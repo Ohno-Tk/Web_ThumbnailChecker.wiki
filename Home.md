@@ -1,7 +1,7 @@
 Welcome to the ThumbnailChecker wiki!
 
 # ReleaseNote
-* 
+* [v1.0](https://github.com/Ohno-Tk/Tool_ThumbnailChecker/releases/tag/v1.0)
 
 # 参考にしたサイト
 * [アップロード時に選択した画像のサムネイルを表示](http://php.o0o0.jp/article/jquery-preview_thumbnail)
